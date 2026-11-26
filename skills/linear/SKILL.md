@@ -35,7 +35,7 @@ Use `-V` only when the user:
 | Command | Usage | Purpose |
 |---------|-------|---------|
 | `create` | `create "<title>" [-d desc / --description-file path] [-p priority] [-e estimate] [--parent ID] [--project name] [--no-project] [--label name] [--assignee <email-or-@me>] [--cycle <number-or-"active">] [--team <key-or-uuid>]` | Create issue |
-| `update` | `update <ID> [-t title] [-d desc / --description-file path] [-p priority] [-e estimate] [--parent ID] [--label name] [--no-labels] [--assignee <email-or-@me>] [--no-assignee] [--project name] [--no-project] [--cycle <number-or-"active">] [--no-cycle] [--team <key-or-uuid>]` | Update fields |
+| `update` | `update <ID> [-t title] [-d desc / --description-file path] [-p priority] [-e estimate] [--parent ID] [--milestone name] [--no-milestone] [--label name] [--no-labels] [--assignee <email-or-@me>] [--no-assignee] [--project name] [--no-project] [--cycle <number-or-"active">] [--no-cycle] [--team <key-or-uuid>]` | Update fields |
 | `delete` | `delete <ID>` | Move one issue to trash by identifier or UUID (recoverable for 30 days) |
 | `done` | `done <ID>` | Mark completed |
 | `state` | `state <ID> "<name>"` | Change state |
